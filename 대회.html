@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>소상공인 매칭 프로그램 설문지</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f7f7f7; padding:20px; }
+    .container { max-width:600px; margin:auto; background:white; padding:25px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+    h2 { text-align:center; margin-bottom:25px; }
+    .question { margin-bottom:20px; }
+    label { font-weight:bold; display:block; margin-bottom:8px; }
+    select, input[type="text"], input[type="number"] { width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; }
+    .options { margin-top:8px; }
+    .options div { margin-bottom:5px; }
+    button { width:100%; padding:12px; border:none; border-radius:8px; background:#4A6CF7; color:white; font-size:16px; cursor:pointer; }
+    button:hover { background:#3d59d8; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>소상공인 매칭 설문지</h2>
+
+    <div class="question">
+      <label>1. 업종을 선택해주세요</label>
+      <select>
+        <option>카페</option>
+        <option>식당</option>
+        <option>베이커리</option>
+        <option>의류 / 패션</option>
+        <option>뷰티 / 헤어</option>
+        <option>라이프스타일 / 소매</option>
+        <option>기타</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>2. 하루 평균 영업시간</label>
+      <select>
+        <option>6시간 이하</option>
+        <option>7-9시간</option>
+        <option>10-12시간</option>
+        <option>13시간 이상</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>3. 주력 고객층</label>
+      <select>
+        <option>10대</option>
+        <option>20대</option>
+        <option>30대</option>
+        <option>40-50대</option>
+        <option>60대 이상</option>
+        <option>가족 단위</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>4. 협업 희망 분야</label>
+      <div class="options">
+        <div><input type="checkbox"> 공동 프로모션</div>
+        <div><input type="checkbox"> 상품 콜라보</div>
+        <div><input type="checkbox"> SNS 마케팅 협업</div>
+        <div><input type="checkbox"> 공간 대여 / 공유</div>
+        <div><input type="checkbox"> 기타</div>
+      </div>
+    </div>
+
+    <div class="question">
+      <label>5. 성격 유형 (가게 운영 스타일)</label>
+      <select>
+        <option>계획적 · 체계적</option>
+        <option>유연 · 변화 선호</option>
+        <option>감성적 · 고객 친화적</option>
+        <option>실용적 · 효율 중심</option>
+      </select>
+    </div>
+
+    <div class="question">
+      <label>6. 협업 가능한 거리 범위 (분 단위)</label>
+      <input type="number" placeholder="예: 10" />
+    </div>
+
+    <button>제출하기</button>
+  </div>
+</body>
+</html>
